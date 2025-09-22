@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#4cdf20",
+          "background-light": "#f6f8f6",
+          "background-dark": "#152111",
+        },
+        fontFamily: {
+          "display": ["Work Sans"]
+        },
+        borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<main class="flex-grow">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-2 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex size-10 items-center justify-center">
+<div class="aspect-square size-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmAT39MMOTpFQpNbNOTC7BMybza7sdIuSSpophxnCsiL0_HGFq8NCRCyHdY7fpQkdFakjfcKY_buDNMzz6u8fLkkhiL-4R1xa3Hjpqk9bBgpf8F_u30qWglQEuEs4hVOA80i3PEb6zGUC6gy4yHe9yW6S4RLubc2pqGXCERioqxHBxecXCiqkjir-pYPZAnKGw8G5ZZohDUXQTDsh9oljEEbj_diA3Pa_RQgCxVI0kKwD4YiLf-eGHuPJLlWTlKObu-zNrhZkmXobF");'></div>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold">Dashboard</h1>
+<div class="size-10"></div>
+</header>
+<div class="p-4">
+<section class="mb-6">
+<h2 class="mb-3 text-2xl font-bold">Team Overview</h2>
+<div class="space-y-2">
+<a class="flex items-center gap-4 rounded-lg bg-background-light p-3 shadow-sm transition-shadow hover:shadow-md dark:bg-background-dark dark:hover:bg-primary/10" href="#">
+<img alt="Ethan Carter" class="size-14 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL18oBRWvKJhLpEVXYJKg04jUqYlP3xLDQeg2tYkYOs79fuVdhnmeGcokcXrZJ422z0B-keHivXeo2kSHU0E94Jm9VaVvgIwKPyuA-JHeVSmP9cN4alPuQNZDvDv2-v_obK28PqEqF15vouLLFN36Ms9gUbnqG791hX4ILgwfLVFGv9iefnXzXSMczXju_gpxoEZH-3rL0eNs0x4TSQ1d3tn-kRjIkCJCbA_Pj0lnkh_X1bKb85AYSx2fZ5vhntxQjZDpeJsSlA7ch"/>
+<div class="flex-grow">
+<p class="font-medium">Ethan Carter</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Harvesting Corn</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-background-light p-3 shadow-sm transition-shadow hover:shadow-md dark:bg-background-dark dark:hover:bg-primary/10" href="#">
+<img alt="Liam Harper" class="size-14 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzrWxviHxIKvSHpaPmZtu25Y3w5On8ryxPlZgg4rnToP-2XHXZ0eVbJtV8iBV7YcEIXSfCND2ELDZ88_2BQOjsYfwH2zvBJ1RhQ6xPeTxR29_eiQwEkXIWIbyy9_iCPtmdcIihEdUP2OX_uXd5934-OYabKHqDq2d-rIPrD5YiZYPNONsdKhiSWSXO7VstsyMsTW5VgNVcvF3OpRlFoM1YSvX13hUF7HjjIbc-QL8zNeBzOMBco8mBJciG-XCvtX38-EInIm5PqLUr"/>
+<div class="flex-grow">
+<p class="font-medium">Liam Harper</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Planting Soybeans</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-background-light p-3 shadow-sm transition-shadow hover:shadow-md dark:bg-background-dark dark:hover:bg-primary/10" href="#">
+<img alt="Noah Bennett" class="size-14 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3dz_jfalQmGjeLxVaFgwUj2R8z0f1o6lxpnYNveYO6fhgl0duxmbbWo66rUY4KD97z7sHVSmwLz-7kCB_jjFwnayC5t6A5UKA1BwkJWDwC0kjnuzyuhFkq1Ykesf6GkE3-iG2bOkVOJIrtnxETfRymNma7BtDc3xhaBONq22sRyKSOnNm4ZgHU7JwrzZnZ_6f41uY0AYLKcB6_FP8qc93YTxgkBbo7C6ob3Kl54tfM-dEzPleALTyB9Z-sqKB0SthZ3qqZ1SWbjXr"/>
+<div class="flex-grow">
+<p class="font-medium">Noah Bennett</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Irrigation Check</p>
+</div>
+<span class="material-symbols-outlined text-gray-400">chevron_right</span>
+</a>
+</div>
+</section>
+<section>
+<h2 class="mb-3 text-2xl font-bold">Pending Approvals</h2>
+<div class="space-y-2">
+<div class="flex items-center gap-4 rounded-lg bg-background-light p-3 shadow-sm dark:bg-background-dark">
+<img alt="Ethan Carter" class="size-14 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkH5KvOm2EBTMPOYZ1hudWwPgZWehMJxeqKWhps0inf15pKyimrIAcjUkzAIpQZ41VLC9O--s4NCNK1OOtDgaDLLe9un9W7Sk5CEmibeDcNsD7NTLK0oGfoki-wNKAKAt3hyiDP0ub_bnPBo18KZkFaKlphXB48jy94urzK14h38RCuVutpXtuN-BkugN6RlGUAcZ_vCdYu8qSMxpSLkdmV_N0Hy6g0UkvzZf-GoR17YpPkIf1vz3UhteHmgjlV48WvedZGC-r9IyT"/>
+<div class="flex-grow">
+<p class="font-medium">Ethan Carter</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Harvest Report</p>
+</div>
+<button class="shrink-0 cursor-pointer rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90">
+                  Approve
+                </button>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-background-light p-3 shadow-sm dark:bg-background-dark">
+<img alt="Liam Harper" class="size-14 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE4H1HtZmR2dE7oFm1mMTmlHXp5rIgRoPdSyp5VnO_W_LlnduXWLNaER-zPLg5ad0rVHRp_fX54xMZ8qiaOB3g6yEXt7gLk80BINztqvfKH1ovrcwtqBHG9UzpB2lu-oFnyZzYKR90pM8fMCmBTCyF3GhAABqllaTivPkQ_4EK-msCXlwvZc5Ht8ZQzd6GZHiXBe-IGm0HZeSOTxzYB9yCt3kQT-Wmam8Y3glJ5i41k85Y03NzHHdc9EDpDImMc6SwnzFhxoJH0v7k"/>
+<div class="flex-grow">
+<p class="font-medium">Liam Harper</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Planting Report</p>
+</div>
+<button class="shrink-0 cursor-pointer rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90">
+                  Approve
+                </button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 pt-2 backdrop-blur-sm dark:bg-background-dark/80">
+<nav class="flex justify-around border-t border-gray-200/50 px-2 pb-3 pt-1 dark:border-gray-700/50">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">add_box</span>
+<p class="text-xs font-medium">Create Report</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">eco</span>
+<p class="text-center text-xs font-medium">Production &amp; Harvest</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<p class="text-xs font-medium">Notifications</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium">Profile</p>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

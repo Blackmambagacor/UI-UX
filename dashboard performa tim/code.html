@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4cdf20",
+            "background-light": "#f6f8f6",
+            "background-dark": "#152111",
+          },
+          fontFamily: {
+            "display": ["Work Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<title>Stitch Design</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-zinc-900 dark:text-zinc-200">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="container mx-auto px-4 py-4 flex items-center justify-between">
+<div class="w-10"></div>
+<h1 class="text-lg font-bold text-center">Dashboard</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-zinc-200 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-zinc-900 dark:text-zinc-200">
+            settings
+          </span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 py-6 space-y-8">
+<section>
+<h2 class="text-2xl font-bold mb-4">Productivity Overview</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<div class="bg-white dark:bg-zinc-900/50 rounded-lg p-4 shadow">
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Total Harvested</p>
+<p class="text-3xl font-bold mt-1">1200 Tons</p>
+<p class="text-sm font-medium text-green-600 dark:text-green-500 mt-2">+10%</p>
+</div>
+<div class="bg-white dark:bg-zinc-900/50 rounded-lg p-4 shadow">
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Average Yield</p>
+<p class="text-3xl font-bold mt-1">2.5 Tons/Acre</p>
+<p class="text-sm font-medium text-red-600 dark:text-red-500 mt-2">-5%</p>
+</div>
+<div class="bg-white dark:bg-zinc-900/50 rounded-lg p-4 shadow">
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Harvest Efficiency</p>
+<p class="text-3xl font-bold mt-1">95%</p>
+<p class="text-sm font-medium text-green-600 dark:text-green-500 mt-2">+2%</p>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-4">Team Performance</h2>
+<div class="bg-white dark:bg-zinc-900/50 rounded-lg p-6 shadow">
+<h3 class="font-bold">Harvest Team Performance</h3>
+<p class="text-4xl font-bold text-zinc-900 dark:text-zinc-100 mt-2">1200 Tons</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Last Month</p>
+<div class="mt-6 space-y-4">
+<div class="flex items-center gap-4">
+<p class="w-16 text-sm font-medium text-zinc-600 dark:text-zinc-400">Team A</p>
+<div class="flex-1 bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full" style="width: 20%"></div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<p class="w-16 text-sm font-medium text-zinc-600 dark:text-zinc-400">Team B</p>
+<div class="flex-1 bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<p class="w-16 text-sm font-medium text-zinc-600 dark:text-zinc-400">Team C</p>
+<div class="flex-1 bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full" style="width: 60%"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-4">Critical Alerts</h2>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-zinc-900/50 rounded-lg shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">
+                  warning
+                </span>
+</div>
+<div>
+<p class="font-semibold">Irrigation Alert</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Low soil moisture detected in Field 3</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-zinc-900/50 rounded-lg shadow">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">
+                  pest_control
+                </span>
+</div>
+<div>
+<p class="font-semibold">Pest Control Alert</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Pest infestation reported in Field 5</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-zinc-200 dark:border-zinc-800">
+<nav class="container mx-auto px-4 py-2 flex justify-around">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">add_box</span>
+<span class="text-xs font-medium">Create Report</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">grass</span>
+<span class="text-xs font-medium">Production</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-xs font-medium">Alerts</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
